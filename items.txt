@@ -1,0 +1,13 @@
+[
+    {
+        "name": "custom_item",
+        "label": "Custom Note Item",
+        "weight": 100,
+        "stack": false,
+        "close": true,
+        "description": "An item you can add a custom note to.",
+        "client": {
+            "export": "custom_item_metadata:useItem"
+        }
+    }
+]
